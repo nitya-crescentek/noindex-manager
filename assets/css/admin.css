@@ -1,0 +1,219 @@
+/* =============================================================================
+   NoIndex Manager — Admin Styles
+   ============================================================================= */
+
+/* -----------------------------------------------------------------------------
+   Settings Page
+   ----------------------------------------------------------------------------- */
+.nim-settings-wrap {
+	max-width: 760px;
+}
+
+.nim-settings-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.nim-settings-title .dashicons {
+	font-size: 28px;
+	width: 28px;
+	height: 28px;
+	color: #d63638;
+}
+
+.nim-settings-wrap .form-table th {
+	padding-top: 18px;
+	vertical-align: top;
+}
+
+/* -----------------------------------------------------------------------------
+   Meta Box
+   ----------------------------------------------------------------------------- */
+.nim-meta-box {
+	padding: 4px 0;
+}
+
+.nim-checkbox-label {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	cursor: pointer;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.nim-checkbox-label input[type="checkbox"] {
+	margin-top: 2px;
+	flex-shrink: 0;
+}
+
+.nim-meta-description {
+	margin: 8px 0 0;
+	color: #646970;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.nim-status {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin-top: 12px;
+	padding: 6px 10px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 500;
+	border-left: 3px solid transparent;
+}
+
+.nim-status--noindexed {
+	background: #fcf0f1;
+	border-left-color: #d63638;
+	color: #d63638;
+}
+
+.nim-status--indexed {
+	background: #edfaef;
+	border-left-color: #00a32a;
+	color: #007017;
+}
+
+.nim-status .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+/* -----------------------------------------------------------------------------
+   Post List Column
+   ----------------------------------------------------------------------------- */
+.column-nim_noindex {
+	width: 80px;
+	text-align: center !important;
+}
+
+.nim-col-icon {
+	color: #646970;
+}
+
+/* Quick toggle button */
+.nim-toggle-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	background: none;
+	border: 1px solid transparent;
+	border-radius: 3px;
+	padding: 3px 7px;
+	cursor: pointer;
+	font-size: 12px;
+	line-height: 1.4;
+	transition: background 0.15s, border-color 0.15s;
+}
+
+.nim-toggle-btn:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+}
+
+.nim-toggle-btn--noindexed {
+	color: #d63638;
+	border-color: #f7c5c6;
+	background: #fcf0f1;
+}
+
+.nim-toggle-btn--noindexed:hover {
+	background: #fcdcdd;
+	border-color: #d63638;
+}
+
+.nim-toggle-btn--indexed {
+	color: #646970;
+	border-color: #ddd;
+}
+
+.nim-toggle-btn--indexed:hover {
+	color: #00a32a;
+	border-color: #b6dfbb;
+	background: #edfaef;
+}
+
+.nim-toggle-btn .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+/* Spinner state */
+.nim-toggle-btn.is-loading {
+	opacity: 0.6;
+	cursor: wait;
+	pointer-events: none;
+}
+
+/* Read-only badge */
+.nim-readonly {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	font-size: 12px;
+	padding: 3px 7px;
+}
+
+.nim-readonly--noindexed {
+	color: #d63638;
+}
+
+.nim-readonly--indexed {
+	color: #646970;
+}
+
+.nim-readonly .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+/* Bulk edit field */
+.nim-bulk-field .inline-edit-col {
+	padding-top: 8px;
+}
+
+/* -----------------------------------------------------------------------------
+   Taxonomy Term List
+   ----------------------------------------------------------------------------- */
+.nim-term-status {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+}
+
+.nim-term-status--noindexed {
+	background: #fcf0f1;
+	color: #d63638;
+}
+
+.nim-term-status--indexed {
+	background: #f0f0f1;
+	color: #8c8f94;
+}
+
+.nim-term-status .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.nim-term-field,
+.nim-term-field-row td {
+	padding-top: 10px;
+}
+
+/* Column width for term tables */
+.column-nim_noindex {
+	width: 60px;
+}
